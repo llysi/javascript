@@ -13,6 +13,7 @@ function greet(name = "Guest"){
 }
 
 //anonymous function
+// product(2, 3); //doesn't work b/c function expression not hoisted
 let product = function (a, b){
     console.log(a*b);
 };
