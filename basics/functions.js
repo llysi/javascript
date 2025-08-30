@@ -6,10 +6,11 @@ function areaOfRectangle(length, width){
 console.log(areaOfRectangle(10, 5));
 
 //function w/ default
+greet() //works b/c function is hoisted to top
+
 function greet(name = "Guest"){
     console.log(`Hello, ${name}!`);
 }
-greet();
 
 //anonymous function
 let product = function (a, b){
