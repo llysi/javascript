@@ -8,14 +8,21 @@
 const book = {  
     title: "The Chamber of Secrets",
     author: "J.K. Rowling",
-    pages: 352
+    pages: 352, 
+    "current page": 300,
+    read() {
+        console.log(`Reading ${book.title} by ${book.author}.`),
+        book["current page"]++;
+    }
 }
-console.log(`Reading ${book.title} by ${book.author}.`);
+book.read();
+book.read();
+console.log(book["current page"]);
 
 // ------ Modify & Delete Properties ------
 
 book.genre = "Fantasy";
-book["pages"] = 354     //works but dot notation better
+book.pages = 400    
 delete book.title;
 console.log(book);
 
