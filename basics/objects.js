@@ -17,7 +17,9 @@ const book = {
 }
 book.read();
 book.read();
-console.log(book["current page"]);
+const key = "current page";
+console.log(book.key); //outputs undefined;
+console.log(book[key]); //works
 
 // ------ Modify & Delete Properties ------
 
