@@ -1,26 +1,20 @@
-//arrays
+// ------ Add & Remove Elements -----
+const favFoods = ["pasta", "kimchi jjigae", "guobao rou"];
+favFoods.push("white wine mussels");
+favFoods.push("butter chicken");
+favFoods.shift();
+favFoods.forEach(food => console.log(food));
 
-const numbers = [1, 2, 3];
-numbers.shift();
+// ------ Slice & Splice -----
+const numbers = [1, 2, 3, 4, 5];
+const slice = numbers.slice(1, 4);
+console.log(slice);
+
+numbers.splice(2, 1); // (start index, number to remove, elements to add,..)
 console.log(numbers);
 
-numbers.unshift("hi");
-console.log(numbers);
-
-numbers.push(4);
-console.log(numbers);
-
-numbers.splice(1, 2, 1);
-console.log(numbers);
-
-const part = numbers.slice(1, 4);
-console.log(part);
-
-//loops:
-//for... of
-const fruits = ["apple", "banana", "cherry"];
-for (const fruit of fruits) {
-    console.log(fruit);
+// ------ Loop through Array -----
+const countries = ["USA", "Canada", "Mexico"];
+for (const country of countries) {
+    console.log(country);
 }
-
-fruits.forEach(f => console.log(f));
