@@ -1,58 +1,31 @@
-const person = {
-  name: "Alice",
-  age: 25,
-  isStudent: true,
-  greet: function () {
-    console.log("Hello!");
-  },
-  "last name": `Bob` 
-};
+// Exercises
 
-//value can be any data type, even functions and other objects
-console.log(person.name);
+// ------ Create Object ------
 
-//properties can be objects w/ 
-console.log(person["name"]);
-console.log(person["last name"]);
+// although book is const, only the book pointer (say bp) *binding* is const. 
+// the object bp points to is mutable, 
+// but bp will always point to the same memory location
+const book = {  
+    title: "The Chamber of Secrets",
+    author: "J.K. Rowling",
+    pages: 352
+}
+console.log(`Reading ${book.title} by ${book.author}.`);
 
+// ------ Modify & Delete Properties ------
 
-// add property
-person.hobby = "reading";
-person["hobby2"] = "reading2";
+book.genre = "Fantasy";
+book["pages"] = 354     //works but dot notation better
+delete book.title;
+console.log(book);
 
-console.log(person);
-
-//modify properties
-person.hobby = 20;
-person["hobby2"] = "biking";
-
-console.log(person);
-
-//delete properties
-delete person.hobby;
-
-console.log(person.hobby); //output: undefined
-
-
-//nested objects
-const groceryCart = {
-    color: "silver",
+// ------ Nested Object ------
+movie = {
+    title: "yay a movie",
+    year: 2088,
     details: {
-        quantity: 5,
-        totalPrice: 500,
-        discount: 0.2,
-        clothingItems: {
-            sweaters: 1,
-            trousers: 2,
-            shirts: 4
-        }
-    },
-    availability: true
-};
-
-console.log(groceryCart);
-console.log(groceryCart.details);
-console.log(groceryCart["details"].clothingItems); // works, but use dot notation instead
-
-groceryCart.details = 5;
-console.log(groceryCart);
+        director: "Alysa",
+        cast: ["John", "Tim", "Rachel Adams"]
+    }
+}
+console.log(`${movie.title} by ${movie.details.director} stars ${movie.details.cast.join(", ")}.`);
