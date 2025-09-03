@@ -1,4 +1,22 @@
-// ------ Add & Remove Elements -----
+// EXERCISES
+const nums = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];
+// ------ Using map() ------
+const numbers = nums.slice(0, 5);
+const squares = numbers.map(x => x**2);
+console.log("Squares from 1-5: ", squares);
+
+// ------ filter() Even Numbers ------
+const evens = nums.filter(x => x % 2 == 0);
+console.log("Evens: ", evens);
+
+// ------ Accumulate w/ reduce() ------
+const numbies = [1, 2, 3, 4, 5];
+const product = numbies.reduce((total, x) => total*x, 1);
+console.log("Product w/ reduce(): ", product);
+
+
+// LESSON
+/*// ------ Add & Remove Elements -----
 const favFoods = ["pasta", "kimchi jjigae", "guobao rou"];
 favFoods.push("white wine mussels");
 favFoods.push("butter chicken");
@@ -78,7 +96,7 @@ person = {...person, country: 'USA'};
 //extracts properties, then collects 'rest' is in details object
 const {age, ...details} = person; 
 console.log(age, typeof age);
-console.log(details, typeof details);
+console.log(details, typeof details);*/
 
 
 
