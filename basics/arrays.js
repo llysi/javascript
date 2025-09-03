@@ -1,18 +1,24 @@
 // EXERCISES
 const nums = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];
+
 // ------ Using map() ------
 const numbers = nums.slice(0, 5);
 const squares = numbers.map(x => x**2);
+
 console.log("Squares from 1-5: ", squares);
 
+
 // ------ filter() Even Numbers ------
-const evens = nums.filter(x => x % 2 == 0);
-console.log("Evens: ", evens);
+const numbies = [...nums, 11, 12, 13, 14, 15];
+const evens = numbies.filter(x => x % 2 == 0);
+
+console.log("Evens from 1-15: ", evens);
+
 
 // ------ Accumulate w/ reduce() ------
-const numbies = [1, 2, 3, 4, 5];
-const product = numbies.reduce((total, x) => total*x, 1);
-console.log("Product w/ reduce(): ", product);
+const product = nums.reduce((total, x) => total*x, 1);
+
+console.log("Product from 1-10: ", product);
 
 
 // LESSON
