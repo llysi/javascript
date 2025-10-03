@@ -11,7 +11,7 @@ const floor = Math.floor(num)
 console.log(`ceiling of ${num}: ${ceil}; floor of ${num}: ${floor}`)
 
 /* Parsing numbers */
-const val = "123.45"
+const val = "123.45abc"
 const intval = parseInt(val)
 const floatval = parseFloat(val)
 console.log(`string: ${val}; int version: ${intval}; float version: ${floatval}`)
