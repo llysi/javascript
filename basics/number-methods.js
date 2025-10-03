@@ -1,6 +1,8 @@
 /* Random Number Generator */
-const rand = Math.floor(Math.random() * 100) + 1
-console.log(`random number: ${rand}`)
+function getRandomInt() {
+    return Math.floor(Math.random() * 100) + 1
+}
+console.log(`random number: ${getRandomInt()}`)
 
 /* Ceiling and floor */
 const num = 7.5
