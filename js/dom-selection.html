@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM Selection</title>
+</head>
+<body>
+    <!-- Exercise 1 -->
+    <h1>DOM Selection</h1>
+    <h2 id="header">This header's background is light blue</h2>
+    <script>
+        const header = document.getElementById("header");
+        header.style.backgroundColor = "lightblue";
+    </script>
+
+    <!-- Exercise 2 -->
+    <div class="box">Box 1</div>
+    <div class="box">Box 2</div>
+    <div class="box">Box 3</div>
+
+    <style>
+        .box {
+            border: 1px solid black;
+            padding: 2px;
+            margin: 2px;
+        }
+    </style>
+
+    <script>
+        const boxes = document.getElementsByClassName("box")
+        for (let box of boxes){
+            box.style.width = "100px";
+        }
+    </script>
+
+    <!-- Exercise 3 -->
+    <ul>
+        <li>Green font</li>
+        <li>Green font</li>
+        <li>Green font</li>
+    </ul>
+    
+    <script>
+        const listItems = document.querySelectorAll("ul li")
+        listItems.forEach((item) => {
+            item.style.color = "green";
+        });
+    </script>
+</body>
+</html>
