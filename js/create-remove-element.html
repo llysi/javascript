@@ -15,15 +15,15 @@
 
     <script>
         const parentList = document.getElementById("my-list");
-        
+
         const listElement = document.createElement("li");
         const listElement2 = document.createElement("li");
         listElement.textContent = "Dynamically added list element!";
         listElement2.textContent = "Dynamically added list element 2!";
         parentList.append(listElement, listElement2);
 
-        listElement3.textContent = "Dynamically added list element 3!";
         const listElement3 = document.createElement("li");
+        listElement3.textContent = "Dynamically added list element 3!";
         parentList.appendChild(listElement3);
 
     </script>
