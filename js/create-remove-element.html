@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Creating & Removing Elements</title>
+</head>
+<body>
+    <h1>Creating and Removing Elements</h1>
+
+    <!-- Create & Append Element-->
+    <ul id="my-list">
+        <li>Existing List element</li>
+    </ul>
+
+    <script>
+        const parentList = document.getElementById("my-list");
+        const listElement = document.createElement("li");
+        listElement.textContent = "Dynamically added list element!"
+        parentList.appendChild(listElement);
+    </script>
+
+    <!-- Insert Element at Specific Position -->
+    <p id="reference">Reference paragraph</p>
+
+    <script>
+        //const parent = document.querySelector("body");
+        const reference = document.getElementById("reference");
+        const paragraph = document.createElement("p");
+        paragraph.textContent = "Dynamically Inserted paragraph!";
+        reference.parentNode.insertBefore(paragraph, reference);
+        //parent.insertBefore(paragraph, reference);
+    </script>
+
+    <!-- Remove Element-->
+    <p id="delete-me">Please don't delete me...</p>
+    <button id="button">Too bad >:)</button>
+    <script>
+        const deleted = document.getElementById("delete-me");
+        button.addEventListener("click", () => {
+            if(deleted){
+                deleted.remove();
+            }
+        });
+    </script>
+
+</body>
+</html>
